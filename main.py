@@ -1,0 +1,1 @@
+print("Thanks for your email — I'm out of office for New Year's Day while my brain installs 2027 (it keeps clicking 'Remind me tomorrow'), and I'll reply on January 2 once it finally accepts the terms and conditions.")
